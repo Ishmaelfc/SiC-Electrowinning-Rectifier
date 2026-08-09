@@ -1,0 +1,26 @@
+# MATLAB / Simulink
+*.asv
+*.m~
+slprj/
+*.slxc
+*.autosave
+
+# MATLAB generated files
+*.mex*
+*.pdb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.bak
+
